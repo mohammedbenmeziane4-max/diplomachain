@@ -32,3 +32,6 @@
 
 # Données personnelles du serveur off-chain
 /server/data
+
+# Rapport : envoye separement
+/rapport/
